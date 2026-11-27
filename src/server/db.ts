@@ -48,7 +48,7 @@ export interface Db {
 
 // Where the data lives: a private Vercel Blob file when a Blob store is connected (the hosted site),
 // otherwise a local JSON file. Every server instance reads and writes the same copy either way.
-const BLOB = Boolean(process.env.BLOB_READ_WRITE_TOKEN) && !process.env.DATA_DIR;
+const BLOB = Boolean(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID) && !process.env.DATA_DIR;
 const BLOB_PATH = "data/db.json";
 // Without a Blob store, Vercel only allows temporary files, which are not shared between instances.
 const DIR = process.env.DATA_DIR ?? (process.env.VERCEL ? join("/tmp", "felimons-data") : join(process.cwd(), ".data"));

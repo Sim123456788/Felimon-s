@@ -72,7 +72,7 @@ These work end to end but are temporary, so you can try the whole store locally.
 | Login | Real accounts: passwords hashed with scrypt, sessions in an httpOnly cookie | `src/server/auth.ts`, `src/app/api/auth/*` |
 | Payments | GCash, Maya and card open a **test payment page** with Approve, Decline and Cancel. Cash on delivery and bank transfer (test account) confirm right away. No card or wallet details are ever asked for | `src/app/pay/*`, `src/app/api/payments` |
 | Email | Every email (welcome, order, payment receipt, newsletter, inquiries) is saved to the **test inbox** at [/mailbox](http://localhost:3000/mailbox) instead of being sent | `src/server/mail.ts` |
-| Data | Locally in `.data/db.json` (git-ignored; delete it to start fresh). On Vercel in a private Blob store (`felimons-data`), used when `BLOB_READ_WRITE_TOKEN` is set | `src/server/db.ts` |
+| Data | Locally in `.data/db.json` (git-ignored; delete it to start fresh). On Vercel in a private Blob store (`felimons-data`), used when `BLOB_READ_WRITE_TOKEN` or `BLOB_STORE_ID` is set | `src/server/db.ts` |
 
 Prices, stock limits and discounts are recalculated on the server when an order is placed. The bag and wishlist stay in the browser.
 
@@ -95,6 +95,7 @@ vercel deploy --prod
 ```
 
 - Deploys are **not** triggered by `git push`: the project isn’t connected to GitHub. To connect it, the Vercel account needs write access to the repository (Project → Settings → Git).
+- **Setting up another Vercel project** (for example one connected to the GitHub repository): the repository root is the app, so leave Root Directory empty. Then add Storage → Blob → a **private** store and connect it to the project, and redeploy. Without it, sign-up and checkout don’t work on Vercel.
 - Orders and accounts are stored in the `felimons-data` Blob store. `vercel.json` runs the site in Singapore (`sin1`), next to the store.
 - While `testMode` is on, search engines are blocked and the test inbox is off.
 
