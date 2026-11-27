@@ -30,7 +30,7 @@ export default async function ConfirmationPage({ searchParams }: Props) {
       <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-gold"><Check size={32} /></span>
       <h1 className="display mt-4 text-4xl">Salamat po!</h1>
       <p className="mt-2">Thanks, {order.address.name.split(" ")[0]}. Your order <strong>{order.number}</strong> is {order.status === "awaiting_transfer" ? "reserved" : "confirmed"}.</p>
-      <p className="mt-1 text-sm text-stone">We sent the details to {order.address.email}.</p>
+      <p className="mt-1 text-sm text-stone">{siteConfig.testMode ? "Test mode: no payment is collected and no email is sent. Keep your order number." : `We sent the details to ${order.address.email}.`}</p>
       {order.status === "awaiting_transfer" && (
         <div className="mt-6 border-2 border-ink bg-white p-5 text-left text-sm">
           <p className="font-semibold">Complete your bank transfer</p>

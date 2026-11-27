@@ -1,0 +1,1502 @@
+[
+ {
+  "handle": "puma-palermo",
+  "sku": "FLM-3017",
+  "vendor": "Puma",
+  "name": "Palermo",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Palermo",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 984,
+  "description": "A terrace-style low with a suede upper, T-toe panel and gum sole.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Green / Gum",
+    "family": "Green",
+    "hex": "#275c43",
+    "accent": "#e9dfc8",
+    "price": 6000,
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "puma-speedcat-og",
+  "sku": "FLM-3016",
+  "vendor": "Puma",
+  "name": "Speedcat OG",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Speedcat",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 985,
+  "description": "A slim motorsport-inspired suede shoe with a rounded heel and a thin, close-to-the-ground sole.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Red / White",
+    "family": "Red",
+    "hex": "#c8442c",
+    "accent": "#f1e9da",
+    "price": 7100,
+    "image": "/products/speedcat.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "puma-suede-classic",
+  "sku": "FLM-3015",
+  "vendor": "Puma",
+  "name": "Suede Classic",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Suede",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 986,
+  "description": "Puma’s long-running suede low with the sweeping side stripe and a flat rubber cupsole.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Red / White",
+    "family": "Red",
+    "hex": "#b3261e",
+    "accent": "#f4f4f1",
+    "price": 5000,
+    "image": "/products/suede.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "new-balance-9060",
+  "sku": "FLM-3014",
+  "vendor": "New Balance",
+  "name": "9060",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "runner",
+  "model": "9060",
+  "tags": [
+   "retro running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 987,
+  "description": "A chunky, sculpted sneaker with a wavy cushioned sole that mixes several New Balance running designs.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Grey",
+    "family": "Grey",
+    "hex": "#9a9ca1",
+    "accent": "#e7e7e4",
+    "price": 8995,
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "new-balance-530",
+  "sku": "FLM-3013",
+  "vendor": "New Balance",
+  "name": "530",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "runner",
+  "model": "530",
+  "tags": [
+   "retro running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 988,
+  "description": "A lightweight 2000s-style runner with open mesh and silver overlays.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White / Silver",
+    "family": "White",
+    "hex": "#f4f4f1",
+    "accent": "#9a9ca1",
+    "price": 6295,
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "new-balance-574",
+  "sku": "FLM-3012",
+  "vendor": "New Balance",
+  "name": "574 Classic",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "runner",
+  "model": "574",
+  "tags": [
+   "retro running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 989,
+  "description": "An everyday retro runner in suede and mesh, comfortable enough for a full day on your feet.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Burgundy",
+    "family": "Red",
+    "hex": "#7a2433",
+    "accent": "#e7e7e4",
+    "price": 6245,
+    "image": "/products/nb-574.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "new-balance-550",
+  "sku": "FLM-3011",
+  "vendor": "New Balance",
+  "name": "550",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "550",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 990,
+  "description": "A revived late-80s basketball low with leather panels, perforations and a bold side N.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White / Burgundy",
+    "family": "Red",
+    "hex": "#7a2433",
+    "accent": "#f4f4f1",
+    "price": 6495,
+    "image": "/products/nb-550.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "salomon-xt-6",
+  "sku": "FLM-3010",
+  "vendor": "Salomon",
+  "name": "XT-6",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "runner",
+  "model": "XT-6",
+  "tags": [
+   "retro running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 991,
+  "description": "Born for long-distance trail running and now a street staple: layered mesh upper, supportive Agile Chassis, grippy Contagrip outsole and one-pull Quicklace.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White",
+    "family": "White",
+    "hex": "#f4f4f1",
+    "accent": "#9a9ca1",
+    "price": 12990,
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "salomon-xa-pro-3d",
+  "sku": "FLM-3009",
+  "vendor": "Salomon",
+  "name": "XA Pro 3D",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "performance",
+  "art": "runner",
+  "model": "XA Pro 3D",
+  "tags": [
+   "running",
+   "trail running",
+   "hiking"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 992,
+  "description": "A stable, durable all-terrain shoe for hikes and rough trails, with one-pull lacing.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Black",
+    "family": "Black",
+    "hex": "#1c1c1f",
+    "accent": "#6b6b73",
+    "price": 10990,
+    "image": "/products/xa-pro-3d.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "salomon-speedcross-6",
+  "sku": "FLM-3008",
+  "vendor": "Salomon",
+  "name": "Speedcross 6",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "performance",
+  "art": "runner",
+  "model": "Speedcross",
+  "tags": [
+   "running",
+   "trail running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 993,
+  "description": "A trail runner with deep, widely spaced lugs for grip on mud and loose ground, plus quick-pull lacing.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Assorted",
+    "family": "Blue",
+    "hex": "#8fc7d1",
+    "accent": "#1c1c1f",
+    "price": 10990,
+    "image": "/products/speedcross.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "adidas-handball-spezial",
+  "sku": "FLM-3007",
+  "vendor": "adidas",
+  "name": "Handball Spezial",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Spezial",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 994,
+  "description": "A low suede court shoe with gold lettering and a grippy gum sole, born on the handball floor.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Black / Gum",
+    "family": "Black",
+    "hex": "#1c1c1f",
+    "accent": "#f4f4f1",
+    "price": 6000,
+    "image": "/products/handball-spezial.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "adidas-campus-00s",
+  "sku": "FLM-3006",
+  "vendor": "adidas",
+  "name": "Campus 00s",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Campus",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 995,
+  "description": "A chunkier take on the suede Campus, with wide laces and a padded, skate-era feel.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Brown",
+    "family": "Beige",
+    "hex": "#8a4f2a",
+    "accent": "#f4f4f1",
+    "price": 5500,
+    "image": "/products/campus-00s.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "adidas-gazelle-indoor",
+  "sku": "FLM-3005",
+  "vendor": "adidas",
+  "name": "Gazelle Indoor",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Gazelle",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 996,
+  "description": "Soft suede, contrast stripes and a translucent gum sole give this terrace favorite its retro look.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Blue",
+    "family": "Blue",
+    "hex": "#2349a8",
+    "accent": "#f4f4f1",
+    "price": 7300,
+    "image": "/products/gazelle-indoor.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "adidas-samba-og",
+  "sku": "FLM-3004",
+  "vendor": "adidas",
+  "name": "Samba OG",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Samba",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 997,
+  "description": "The slim indoor-football classic: leather upper, suede toe overlay, three stripes and a gum sole.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White / Black",
+    "family": "White",
+    "hex": "#f4f4f1",
+    "accent": "#1c1c1f",
+    "price": 6800,
+    "image": "/products/samba-og.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "nike-zoom-vomero-5",
+  "sku": "FLM-3003",
+  "vendor": "Nike",
+  "name": "Zoom Vomero 5",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "runner",
+  "model": "Vomero 5",
+  "tags": [
+   "retro running",
+   "running"
+  ],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 998,
+  "description": "A 2000s running design with breathable mesh, layered overlays and soft, springy cushioning.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "Sail",
+    "family": "Beige",
+    "hex": "#e9dfc8",
+    "accent": "#9a9ca1",
+    "price": 8895,
+    "image": "/products/vomero-5.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "nike-dunk-low-retro",
+  "sku": "FLM-3002",
+  "vendor": "Nike",
+  "name": "Dunk Low Retro",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Dunk Low",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 999,
+  "description": "An 80s basketball favorite with two-tone leather panels and a low, easy-to-style shape.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White / Green",
+    "family": "Green",
+    "hex": "#275c43",
+    "accent": "#f4f4f1",
+    "price": 6295,
+    "image": "/products/dunk-low.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "nike-air-force-1-07",
+  "sku": "FLM-3001",
+  "vendor": "Nike",
+  "name": "Air Force 1 '07",
+  "genders": [
+   "men",
+   "women"
+  ],
+  "department": "footwear",
+  "category": "lifestyle",
+  "art": "low",
+  "model": "Air Force 1",
+  "tags": [],
+  "isNew": false,
+  "createdAt": "2026-11-26",
+  "sold": 1000,
+  "description": "The classic court low in clean all-white leather, with a cushioned sole that goes with almost anything.",
+  "details": [
+   "100% authentic",
+   "Brand-new in original box",
+   "Unisex, listed in US men’s sizes"
+  ],
+  "variants": [
+   {
+    "color": "White",
+    "family": "White",
+    "hex": "#f4f4f1",
+    "accent": "#cfcdc6",
+    "price": 5895,
+    "image": "/products/air-force-1.webp",
+    "sizes": [
+     {
+      "size": "6",
+      "stock": 5
+     },
+     {
+      "size": "6.5",
+      "stock": 5
+     },
+     {
+      "size": "7",
+      "stock": 5
+     },
+     {
+      "size": "7.5",
+      "stock": 5
+     },
+     {
+      "size": "8",
+      "stock": 5
+     },
+     {
+      "size": "8.5",
+      "stock": 5
+     },
+     {
+      "size": "9",
+      "stock": 5
+     },
+     {
+      "size": "9.5",
+      "stock": 5
+     },
+     {
+      "size": "10",
+      "stock": 5
+     },
+     {
+      "size": "10.5",
+      "stock": 5
+     },
+     {
+      "size": "11",
+      "stock": 5
+     },
+     {
+      "size": "12",
+      "stock": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "felimons-gift-card",
+  "sku": "FLM-GIFT",
+  "vendor": "Felimon’s",
+  "name": "Felimon’s Digital Gift Card",
+  "genders": [
+   "men",
+   "women",
+   "youth"
+  ],
+  "department": "gift-cards",
+  "category": "gift-cards",
+  "art": "giftcard",
+  "tags": [
+   "gift"
+  ],
+  "isNew": false,
+  "createdAt": "2026-07-28",
+  "sold": 260,
+  "description": "Let them choose their own pair. The code arrives by email and can be used on anything in the store.",
+  "details": [
+   "Delivered by email",
+   "No delivery fee",
+   "Not eligible for discounts"
+  ],
+  "variants": [
+   {
+    "color": "Ink and Gold",
+    "family": "Black",
+    "hex": "#0b0b0c",
+    "accent": "#c9a24b",
+    "price": 1000,
+    "image": "/products/site-gift.webp",
+    "sizes": [
+     {
+      "size": "₱1,000",
+      "stock": 99,
+      "price": 1000
+     },
+     {
+      "size": "₱2,000",
+      "stock": 99,
+      "price": 2000
+     },
+     {
+      "size": "₱3,000",
+      "stock": 99,
+      "price": 3000
+     },
+     {
+      "size": "₱5,000",
+      "stock": 99,
+      "price": 5000
+     }
+    ]
+   }
+  ]
+ }
+]

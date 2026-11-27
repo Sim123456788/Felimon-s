@@ -72,7 +72,7 @@ These work end to end but are temporary, so you can try the whole store locally.
 | Login | Real accounts: passwords hashed with scrypt, sessions in an httpOnly cookie | `src/server/auth.ts`, `src/app/api/auth/*` |
 | Payments | GCash, Maya and card open a **test payment page** with Approve, Decline and Cancel. Cash on delivery and bank transfer (test account) confirm right away. No card or wallet details are ever asked for | `src/app/pay/*`, `src/app/api/payments` |
 | Email | Every email (welcome, order, payment receipt, newsletter, inquiries) is saved to the **test inbox** at [/mailbox](http://localhost:3000/mailbox) instead of being sent | `src/server/mail.ts` |
-| Data | Accounts, orders, emails and inquiries live in `.data/db.json` (git-ignored). Delete the file to start fresh | `src/server/db.ts` |
+| Data | Locally in `.data/db.json` (git-ignored; delete it to start fresh). On Vercel in a private Blob store (`felimons-data`), used when `BLOB_READ_WRITE_TOKEN` is set | `src/server/db.ts` |
 
 Prices, stock limits and discounts are recalculated on the server when an order is placed. The bag and wishlist stay in the browser.
 
@@ -80,7 +80,7 @@ The test inbox is on during `npm run dev` and off in production unless `TEST_MAI
 
 ## Going live: replace the test pieces
 
-1. **Database:** swap `src/server/db.ts` for a real database (Postgres, Supabase, etc.). The JSON file isn’t safe for many simultaneous users or serverless hosting.
+1. **Database:** swap `src/server/db.ts` for a real database (Postgres, Supabase, etc.). One JSON file works for trying the store, but every write rewrites all data and it slows down as orders grow.
 2. **Payments:** use PayMongo, Xendit or another Philippine gateway. Create a checkout session in `POST /api/orders` instead of the `/pay` test page, and mark orders paid from the provider’s webhook, not from the browser.
 3. **Email:** replace the body of `sendEmail` in `src/server/mail.ts` with your provider (Resend, SendGrid or SMTP).
 4. **Login:** add password reset by email and rate limiting on `/api/auth/login`, or move to a hosted auth provider.
@@ -88,10 +88,15 @@ The test inbox is on during `npm run dev` and off in production unless `TEST_MAI
 
 ## Deploy to Vercel
 
-1. Push the repository to GitHub, GitLab or Bitbucket.
-2. Import it in Vercel and set **Root Directory** to `frontend`.
-3. Add `NEXT_PUBLIC_SITE_URL` with your production URL, then deploy.
-4. Connect a real database first: Vercel’s file system doesn’t keep `.data/db.json` between requests.
+The live project is `mpte/felimons` (https://felimons.vercel.app), deployed from this folder with the Vercel CLI:
+
+```bash
+vercel deploy --prod
+```
+
+- Deploys are **not** triggered by `git push`: the project isn’t connected to GitHub. To connect it, the Vercel account needs write access to the repository (Project → Settings → Git).
+- Orders and accounts are stored in the `felimons-data` Blob store. `vercel.json` runs the site in Singapore (`sin1`), next to the store.
+- While `testMode` is on, search engines are blocked and the test inbox is off.
 
 ## Before launch
 

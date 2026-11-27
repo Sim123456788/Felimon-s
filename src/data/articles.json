@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "sneaker-care-guide",
+    "category": "Care",
+    "title": "A simple sneaker care routine that actually sticks",
+    "excerpt": "Ten minutes a week keeps your pairs looking fresh. Here is what to do, and what to avoid.",
+    "date": "2026-11-12",
+    "art": "cleaner",
+    "hex": "#275c43",
+    "accent": "#efe6d2",
+    "sections": [
+      {
+        "heading": "Brush first",
+        "body": "Remove the laces and knock off dry dirt with a soft brush. Wetting a dirty shoe first only pushes grit deeper into the material."
+      },
+      {
+        "heading": "Clean gently",
+        "body": "Use a small amount of mild cleaner on a damp brush. Work in circles, then wipe with a clean cloth. Test suede and nubuck in a hidden spot, and use as little water as possible."
+      },
+      {
+        "heading": "Dry the right way",
+        "body": "Stuff the shoes with plain paper and let them air dry in the shade. Direct sun and dryers can weaken glue and yellow the soles."
+      }
+    ],
+    "image": "/products/site-running.webp"
+  },
+  {
+    "slug": "how-to-find-your-size",
+    "category": "Fit",
+    "title": "How to find your size without leaving home",
+    "excerpt": "A sheet of paper, a pencil and a ruler are all you need to measure your feet properly.",
+    "date": "2026-10-28",
+    "art": "runner",
+    "hex": "#2349a8",
+    "accent": "#f4f4f1",
+    "sections": [
+      {
+        "heading": "Measure in the evening",
+        "body": "Feet swell slightly during the day. Measuring in the evening, in the socks you plan to wear, gives a more comfortable fit."
+      },
+      {
+        "heading": "Trace and measure",
+        "body": "Stand on paper, trace each foot with the pencil held upright, then measure heel to longest toe. Use the longer foot."
+      },
+      {
+        "heading": "Match the chart",
+        "body": "Enter your length in our Size Finder on the Size Chart page. Brands fit differently, so if you are between sizes, go up for running shoes."
+      }
+    ],
+    "image": "/products/site-rotation.webp"
+  },
+  {
+    "slug": "styling-retro-runners",
+    "category": "Style",
+    "title": "Three easy ways to style retro runners",
+    "excerpt": "Suede panels and chunky soles go with more than gym shorts. Try these everyday combinations.",
+    "date": "2026-10-09",
+    "art": "runner",
+    "hex": "#9a9ca1",
+    "accent": "#b3261e",
+    "sections": [
+      {
+        "heading": "Relaxed denim",
+        "body": "Straight or wide-leg jeans with a slight break let the shape of the shoe show. Keep the top simple."
+      },
+      {
+        "heading": "Tailored but casual",
+        "body": "Pleated trousers, a tucked tee and crew socks make an easy smart-casual outfit."
+      },
+      {
+        "heading": "Off-duty sporty",
+        "body": "Track pants and a pullover are the natural partners. Pick one color from the shoe and repeat it once."
+      }
+    ],
+    "image": "/products/vomero-5.webp"
+  }
+]

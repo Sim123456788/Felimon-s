@@ -1,0 +1,9 @@
+# Never upload local data, secrets or build output
+node_modules
+.next
+.data
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store

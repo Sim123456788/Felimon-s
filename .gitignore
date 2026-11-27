@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+.next/
+
+# Local test database (accounts, orders, emails) and secrets
+.data/
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
+.vercel
+.env*
+!.env.example

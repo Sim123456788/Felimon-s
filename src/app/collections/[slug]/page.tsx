@@ -23,7 +23,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     <div className="wrap py-4">
       <Breadcrumbs items={[[c.title]]} />
       <h1 className="display mt-3 text-4xl md:text-5xl">{c.title}</h1>
-      <p className="mb-4 mt-2 max-w-xl text-sm text-stone">{c.intro} {products.length} products in this collection.</p>
+      <p className="mb-4 mt-2 max-w-xl text-sm text-stone">{c.intro}</p>
       <CollectionView key={c.slug} products={products} />
     </div>
   );

@@ -1,0 +1,52 @@
+[
+  {
+    "group": "Orders",
+    "q": "How do I track my order?",
+    "a": "Open Track Your Order and enter your order number with the email you used at checkout."
+  },
+  {
+    "group": "Orders",
+    "q": "Can I change or cancel my order?",
+    "a": "Contact us as soon as possible. We can usually help before the parcel is handed to the courier."
+  },
+  {
+    "group": "Orders",
+    "q": "Can I return or exchange an item?",
+    "a": "Yes, within 14 days if it’s unworn with the box and tags. Defective or wrong items are always covered. See Returns & Exchanges for details."
+  },
+  {
+    "group": "Delivery",
+    "q": "Do you deliver nationwide?",
+    "a": "Yes. We ship nationwide from Iloilo City. Panay and Guimaras usually get orders in 1 to 3 business days; other areas take 2 to 7. You can also pick up for free at our Iloilo City store."
+  },
+  {
+    "group": "Delivery",
+    "q": "When is delivery free?",
+    "a": "Standard delivery is free when your order is ₱5,000 or more after discounts. Gift cards do not count toward the total."
+  },
+  {
+    "group": "Payments",
+    "q": "Which payment methods do you accept?",
+    "a": "GCash, Maya, credit and debit cards, cash on delivery and bank transfer. Online payments open your provider’s secure page; we never store card numbers or wallet PINs."
+  },
+  {
+    "group": "Delivery",
+    "q": "Can I pick up my order?",
+    "a": "Yes. Choose Store pickup at checkout. We’ll email you when it’s ready at our Iloilo City store. Bring your order number and a valid ID."
+  },
+  {
+    "group": "Products",
+    "q": "Are your shoes authentic?",
+    "a": "Felimon’s sells authentic pairs only. Every item is checked before it is packed."
+  },
+  {
+    "group": "Products",
+    "q": "What size should I get?",
+    "a": "Use the Size Finder on the Size Chart page. If you are between sizes, choose the larger one for running shoes."
+  },
+  {
+    "group": "Rewards",
+    "q": "What do members get?",
+    "a": "Members get 10% off select full-priced items and earn 1 point for every ₱100 spent."
+  }
+]

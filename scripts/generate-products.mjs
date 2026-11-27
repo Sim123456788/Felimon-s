@@ -204,7 +204,7 @@ products.push({
   genders: ["men", "women", "youth"],
   department: "gift-cards", category: "gift-cards", art: "giftcard",
   tags: ["gift"],
-  isNew: false, createdAt: daysAgo(120), sold: 260, rating: 5, reviews: 41,
+  isNew: false, createdAt: daysAgo(120), sold: 260,
   description: "Let them choose their own pair. The code arrives by email and can be used on anything in the store.",
   details: ["Delivered by email", "No delivery fee", "Not eligible for discounts"],
   variants: [{
