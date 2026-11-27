@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Felimon's">
+
+<g transform="translate(20 20) scale(1.0)">
+  <rect width="160" height="160" rx="38" fill="#0B0B0C"/>
+  <g transform="translate(13 0) skewX(-8)">
+    <path d="M50 34H122L111 58H76V126H50Z" fill="#F6F3EC"/>
+    <path d="M76 74H112L102 94H76Z" fill="#C9A24B"/>
+  </g>
+  <path d="M46 137H124L119 147H41Z" fill="#C9A24B"/>
+</g>
+</svg>
