@@ -1,5 +1,7 @@
 # Felimon’s storefront
 
+**Live site:** https://felimon-s.vercel.app
+
 The online store for Felimon’s Footwear in Iloilo City, built with Next.js (App Router), TypeScript, Tailwind CSS and Zustand. Login, payments and email run in a local test mode (see below).
 
 ## Setup
